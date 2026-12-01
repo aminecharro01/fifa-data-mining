@@ -1,0 +1,12 @@
+# Données Kaggle (à télécharger séparément)
+archive/
+
+# Documents (non versionnés)
+COMPRENDRE.md
+rapport/
+Mini-projets-G5.txt
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+.claude/
